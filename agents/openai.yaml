@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cline 用量查询"
+  short_description: "查询 ClinePass 的 5 小时、周和月用量"
+  default_prompt: "查询我的 ClinePass 当前用量和各限额的重置时间。"
